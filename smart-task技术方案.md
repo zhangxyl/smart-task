@@ -779,13 +779,4 @@ server {
 
 本技术方案基于MVP原则，采用Spring Boot + Vue3前后端分离架构，支持多实例部署。核心功能聚焦用户体系、任务管理、AI解析、消息提醒四大模块。
 
-**技术亮点：**
-- 认证：Sa-Token框架，Token存储于Redis，支持分布式Session
-- 日志：Logback + SLF4J统一日志管理，支持日志轮转
-- 数据库：Druid连接池，提供SQL监控和性能分析
-- 分布式锁：Redisson客户端，保证多实例任务不重复执行
-- 定时任务：Spring Scheduler + Redisson分布式锁，轻量级实现
-
-架构设计充分考虑扩展性，为后续功能迭代和性能优化奠定基础。
-
 ---
